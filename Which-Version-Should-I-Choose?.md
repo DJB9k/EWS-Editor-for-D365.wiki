@@ -1,5 +1,4 @@
-# Which Version Should I Choose?
-As of the 1.7.16 release, EWS Editor for Dynamics 365 now comes in two builds:
+As of the **1.7.16** release, EWS Editor for Dynamics 365 now comes in two builds:
 
 * A build that utilizes the **2.2.1.0** version of the EWS Managed API.
 * A build that utilizes the **15.0.913.15** version of the EWS Managed API.
