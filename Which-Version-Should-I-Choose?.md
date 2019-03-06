@@ -10,3 +10,7 @@ The 2.2.1.0 version of the EWS Managed API is an updated build that includes fix
 * If you are using **Dynamics 365 Online**, it is recommended that you use the **2.2.1.0** version.
 * If you are using **Dynamics 365 On Premise** between build **8.0-9.0**, use the **15.0.913.15** version.
 
+***
+
+_Note:_ The version of the EWS Managed API included in each build is considered an approximate version of what is utilized in their respective D365 environment counterparts. 
+
